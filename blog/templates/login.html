@@ -8,6 +8,7 @@
 <body>
     <nav>
         <a href="{{ url_for('main.index') }}">Home</a>
+        <a href="{{ url_for('main.register') }}">Register</a>
     </nav>
     <h1>Login</h1>
     {% with messages = get_flashed_messages() %}
@@ -20,5 +21,10 @@
         <label>Password: <input type="password" name="password" required></label><br>
         <button type="submit">Log In</button>
     </form>
+
+    <p style="margin-top: 1.5rem;">
+        Don't have an account?
+        <a href="{{ url_for('main.register') }}">Register here</a>
+    </p>
 </body>
 </html>
