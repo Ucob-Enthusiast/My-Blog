@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>New Article - My Blog</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('main.index') }}">Home</a>
+    </nav>
+    <h1>Create New Article</h1>
+    <form method="POST">
+        <label>Title:<br><input type="text" name="title" required></label><br><br>
+        <label>Body:<br><textarea name="body" rows="8" cols="50" required></textarea></label><br><br>
+        <button type="submit">Publish</button>
+    </form>
+</body>
+</html>
